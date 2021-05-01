@@ -6,4 +6,4 @@ Reporte: https://github.com/chrisolis/Examen-Parcial-2-Parte-Practica/wiki/Repor
 
 Video de demostración del código: https://youtu.be/jl_OMRUYnu4
 
-Favor de utilizar el sidebar de la derecha para acceder a las otras secciones
+
