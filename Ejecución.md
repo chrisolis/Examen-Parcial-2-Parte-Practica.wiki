@@ -2,3 +2,6 @@ Al tener abierta la misma carpeta en la que ubicamos nuestro código en la termi
 
 `python3 examprac.py`
 
+Así se debería ver:
+
+
