@@ -1,1 +1,1 @@
-Tecnológico de Monterrey, Campus Puebla 
+Favor de utilizar el sidebar de la derecha para acceder a las otras secciones
